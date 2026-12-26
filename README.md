@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/sannisharma32/Leetcode_diary/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/sannisharma32/Leetcode_diary/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -29,4 +31,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/sannisharma32/Leetcode_diary/tree/master/0319-bulb-switcher) |
+## Array
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/sannisharma32/Leetcode_diary/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/sannisharma32/Leetcode_diary/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
