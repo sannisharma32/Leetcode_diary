@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0392-is-subsequence](https://github.com/sannisharma32/Leetcode_diary/tree/master/0392-is-subsequence) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/sannisharma32/Leetcode_diary/tree/master/3894-traffic-signal-color) |
@@ -57,4 +58,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+## Two Pointers
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/sannisharma32/Leetcode_diary/tree/master/0392-is-subsequence) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/sannisharma32/Leetcode_diary/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
