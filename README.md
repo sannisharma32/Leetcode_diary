@@ -4,11 +4,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/sannisharma32/Leetcode_diary/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
+| [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/sannisharma32/Leetcode_diary/tree/master/3894-traffic-signal-color) |
 ## Greedy
@@ -47,4 +49,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/sannisharma32/Leetcode_diary/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+## Sliding Window
+|  |
+| ------- |
+| [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 <!---LeetCode Topics End-->
