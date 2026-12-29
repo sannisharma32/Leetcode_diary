@@ -4,12 +4,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/sannisharma32/Leetcode_diary/tree/master/0383-ransom-note) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/sannisharma32/Leetcode_diary/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/sannisharma32/Leetcode_diary/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/sannisharma32/Leetcode_diary/tree/master/0392-is-subsequence) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -26,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/sannisharma32/Leetcode_diary/tree/master/0383-ransom-note) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
