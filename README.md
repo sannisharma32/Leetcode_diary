@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/sannisharma32/Leetcode_diary/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/sannisharma32/Leetcode_diary/tree/master/0389-find-the-difference) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sannisharma32/Leetcode_diary/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/sannisharma32/Leetcode_diary/tree/master/3842-toggle-light-bulbs) |
 ## String
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/sannisharma32/Leetcode_diary/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/sannisharma32/Leetcode_diary/tree/master/0392-is-subsequence) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sannisharma32/Leetcode_diary/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/sannisharma32/Leetcode_diary/tree/master/3894-traffic-signal-color) |
 ## Greedy
@@ -32,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/sannisharma32/Leetcode_diary/tree/master/0383-ransom-note) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sannisharma32/Leetcode_diary/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sannisharma32/Leetcode_diary/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
@@ -45,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/sannisharma32/Leetcode_diary/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/sannisharma32/Leetcode_diary/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/sannisharma32/Leetcode_diary/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Simulation
